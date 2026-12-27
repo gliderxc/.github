@@ -8,8 +8,12 @@
 
 - **Play now:** [gliderxc.com](https://gliderxc.com)
 - **Languages:** English · Português (BR) · Español · 日本語 · Bahasa Indonesia
-- **Season 1 is live:** 6 launches · 8 real flying days · 4 Races up to 78.1 km
-- **Flying sites:** Morro do Queimado · Lagoa da Conceição · Canelinha · Bela Aliança · Pico do Gavião (Brazil) · Nanyo Sky Park (Japan)
+- **Season 1 is live:** 6 playable launches across 3 regions · 8 real flying days · 4 Races up to 78.1 km
+- **Santa Catarina, Brazil:** Morro do Queimado · Lagoa da Conceição · Canelinha · Bela Aliança
+- **Minas Gerais, Brazil:** Pico do Gavião
+- **Yamagata, Japan:** Nanyo Sky Park
+- **Voice and Live Spectator:** Talk to pilots over push-to-talk radio or watch a flight live.
+- **Sign in with email or Google** to save your career and join the standings.
 - **Wing classes:** Class A, B, C, D, and CCC gliders across three leagues (Easy, Medium, Real)
 
 | | |
@@ -27,6 +31,7 @@
 - **Reddit:** [r/gliderxc](https://www.reddit.com/r/gliderxc/)
 - **YouTube:** [@gliderxc](https://www.youtube.com/@gliderxc)
 - **Instagram:** [@gliderxcgame](https://www.instagram.com/gliderxcgame/)
+- **Facebook:** [@gliderxcgame](https://www.facebook.com/gliderxcgame/)
 - **TikTok:** [@gliderxcgame](https://www.tiktok.com/@gliderxcgame)
 - **X:** [@gliderxc](https://x.com/gliderxc)
 - **Bluesky:** [@gliderxc.bsky.social](https://bsky.app/profile/gliderxc.bsky.social)
