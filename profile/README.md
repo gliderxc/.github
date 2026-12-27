@@ -31,3 +31,7 @@
 - **X:** [@gliderxc](https://x.com/gliderxc)
 - **Bluesky:** [@gliderxc.bsky.social](https://bsky.app/profile/gliderxc.bsky.social)
 - **Wikidata:** [Q142586409](https://www.wikidata.org/wiki/Q142586409)
+
+---
+
+Developed by **Rafael Kvitko Reis** · [LinkedIn](https://www.linkedin.com/in/raffareis/) · [GitHub](https://github.com/raffareis) · [Instagram](https://www.instagram.com/raffareis/)
